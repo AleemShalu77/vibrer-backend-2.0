@@ -1,0 +1,25 @@
+export declare const MESSAGES: {
+    SUCCESS: string;
+    CREATED: string;
+    UPDATED: string;
+    DELETED: string;
+    NOT_FOUND: string;
+    ALREADY_EXISTS: string;
+    BAD_REQUEST: string;
+    UNAUTHORIZED: string;
+    SERVER_ERROR: string;
+    RESET_SUCCESS: string;
+    PASSWORD_MISMATCH: string;
+    USER_NOT_FOUND: string;
+    TOKEN_EXPIRED: string;
+    INVALID_CREDENTIALS: string;
+    LOGIN_SUCCESS: string;
+    INVALID_TOKEN: string;
+    ACCOUNT_VERIFIED: string;
+    RESET_LINK_SENT: string;
+    EMAIL_ERROR: string;
+    VALIDATION_ERROR: string;
+    USERNAME_AVAILABLE: string;
+    USERNAME_EXISTS: string;
+    UNSUPPORTED_FORMAT: string;
+};
